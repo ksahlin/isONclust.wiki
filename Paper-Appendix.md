@@ -4,12 +4,19 @@
 
 
 ## Alignment parameters
-For Smith-Waterman alignment of a read $r$ to a representative $c$,
-\ourtool uses the following parameters: $match=2, mismatch= -2, gapExt= -1$. 
-$GapOpen$ is set as a function of the combined error rate of $r$ and $c$, 
-denoted by $\epsilon = \epsilon_r+\epsilon_c$:
-$gapOpen = 2$ for $\epsilon > 0.1$, $gapOpen=3$ for $0.04<\epsilon \leq 0.1$, $gapOpen=4$ for $0.01<\epsilon \leq 0.04$, $gapOpen=5$ for $\epsilon \leq 0.01$. 
+For Smith-Waterman alignment of a read _r_ to a representative _c_,
+isONclust uses the following parameters: `match=2, mismatch= -2, gapExt= -1`. 
+`GapOpen` is set as a function of the combined error rate of _r_ and _c_, 
+denoted by ![f1] = ![f2] + ![f3]:
+`gapOpen = 2` for ![f1] > 0.1, `gapOpen=3` for ![f4], `gapOpen=4` for ![f5], `gapOpen=5` for ![f6]. 
 
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=\epsilon
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\epsilon_r
+[f3]: http://chart.apis.google.com/chart?cht=tx&chl=\epsilon_c
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=0.04<\epsilon\leq0.1
+[f5]: http://chart.apis.google.com/chart?cht=tx&chl=0.01<\epsilon\leq0.04
+[f6]: http://chart.apis.google.com/chart?cht=tx&chl=\epsilon\leq0.01
 
 ## Commands used for running tools
 
